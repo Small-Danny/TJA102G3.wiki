@@ -39,13 +39,13 @@
 
 1. 登入 GitHub，點擊右上角 [+號]，點 New repository。
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image.png)
+![image.png](images/image.png)
 
 1. 填寫儲存庫名稱，選擇 Private (私有)。
 2. 點擊 Create repository。
 3. 進入儲存庫的 Settings ->> Collaborators，邀請團隊成員，需輸入對方 GitID，右上角投像名稱。
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image%201.png)
+![image.png](images/image%201.png)
 
 ### **步驟 1.2：在 Eclipse 建立 Maven 專案**
 
@@ -188,7 +188,7 @@ Thumbs.db
 4. 在 Commit Message 欄位輸入 `Initial commit`。
 5. 點擊 Commit (先不要 Push)。
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image%202.png)
+![image.png](images/image%202.png)
 
 **對應 Git 指令 (Command Line):**
 
@@ -217,9 +217,9 @@ git commit -m "Initial commit"
 5. 勾選 Store in Secure Store 以便記憶密碼。
 6. 點擊 Preview -> Push 完成推送。勾起來後會問你要不要設密碼提示，可以不要理他
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image%203.png)
+![image.png](images/image%203.png)
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image%204.png)
+![image.png](images/image%204.png)
 
 **對應 Git 指令 (Command Line):**
 
@@ -238,14 +238,14 @@ git push -u origin master
 
 1. 打開 Eclipse，選擇 File -> Import... -> Git -> Projects from Git (with smart import)。
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image%205.png)
+![image.png](images/image%205.png)
 
 1. 選擇 Clone URI。
 2. 貼上 GitHub 儲存庫的 URL，填入帳號密碼 (權杖)。
 3. 選擇要 clone 的分支 (通常是 master 或 main)。
 4. 選擇本地存放路徑，完成後 Eclipse 會自動將其匯入為 Maven 專案。
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image%206.png)
+![image.png](images/image%206.png)
 
 ```bash
 # 前往您想存放專案的工作區資料夾
@@ -266,7 +266,7 @@ git clone <Your-GitHub-Repo-URL>
 3. 點擊 Finish。Eclipse 會自動建立並切換到新分支。
 4. 輸入名字，讓人知道你分支是誰，簡單好看
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image%207.png)
+![image.png](images/image%207.png)
 
 **對應 Git 指令 (Command Line):**
 
@@ -300,14 +300,14 @@ git push -u origin feature/user-login
 
 1. 將分支推送到 GitHub 後，頁面會出現提示，點擊 Compare & pull request。
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image%208.png)
+![image.png](images/image%208.png)
 
 1. 確認 base 分支是 master，compare 是你的開發分支。
 2. 填寫標題和說明，指派審核人員 (Reviewers)。
 3. 點擊 Create pull request。
 4. 會出現PR通知
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image%209.png)
+![image.png](images/image%209.png)
 
 ### **步驟 5.2：審核與合併**
 
@@ -316,7 +316,7 @@ git push -u origin feature/user-login
 1. 審核人員檢視程式碼，若無問題則點擊 Merge pull request。
 2. 確認合併。
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image%2010.png)
+![image.png](images/image%2010.png)
 
 ### **步驟 5.3：同步遠端主幹至本地**
 
@@ -328,7 +328,7 @@ git push -u origin feature/user-login
 2. 在專案上按右鍵 -> Team -> Pull。
 3. 在跳出視窗中，**勾選 Rebase 選項**，然後 Finish。這會讓你的提交歷史保持線性，更加整潔。
 
-![image.png](%E5%9C%98%E9%9A%8A%20Git%20%E6%A8%99%E6%BA%96%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%20(SOP)_Eclipse%2026c7f1b7104c806daf1ae99ea34347b9/image%2011.png)
+![image.png](images/image%2011.png)
 
 **對應 Git 指令 (Command Line):**
 
